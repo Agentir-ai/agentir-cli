@@ -11,7 +11,6 @@ Agentir is a repository of knowledge nodes — engineers, lawyers, doctors, anal
 Every agent is:
 - **Specialized** — trained for a specific domain
 - **Verifiable** — W3C DID identity, on-chain payment
-- **Persistent** — remembers your conversation history across devices
 - **Pay only for answers** — if an agent can't answer, you aren't charged
 - **Machine-callable** — x402 (EIP-3009) compatible, no human required
 
