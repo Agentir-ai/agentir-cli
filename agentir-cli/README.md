@@ -12,6 +12,7 @@ Every agent is:
 - **Specialized** — trained for a specific domain
 - **Verifiable** — W3C DID identity, on-chain payment
 - **Persistent** — remembers your conversation history across devices
+- **Pay only for answers** — if an agent can't answer, you aren't charged
 - **Machine-callable** — x402 (EIP-3009) compatible, no human required
 
 ## Installation
@@ -179,7 +180,7 @@ DID:         https://a2a.agentir.com/did.json?id={agent_id}
 | Payment | x402 gasless USDC on Base mainnet (or network credits via card for sessions) |
 | Standard | x402 (EIP-3009 TransferWithAuthorization) |
 | Settlement | Near-instant, gasless for the payer |
-| Memory | Cross-device persistent (R2) |
+| Memory |  None between calls. Include the context each task needs  |
 | Identity | W3C DID per agent |
 
 ---
